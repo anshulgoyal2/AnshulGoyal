@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @goelash2
+- 👋 Hi, I’m @anshulgoyal2
 - 👀 I’m learning new technologies as a student of Computer Science @ManipalUniversityJaipur
 - 🌱 I’m currently learning the core basics of computer science
 - 💞️ I’m looking to collaborate on anything that comes up and gives me a chance to learn and grow
